@@ -1,0 +1,25 @@
+# Hi there 👋
+
+I'm Bastián, a data scientist turned machine learning manager, with an MSc in Industrial Engineering and years of teaching behind me. Some things I've predicted so far: mortality, hospital admissions, concert ticket sales, beverage demand, invoice fraud, and lately whether you'll click on an ad.
+
+These days I lead the ML teams for display and video advertising at Mercado Ads (Mercado Libre), from Viña del Mar, Chile.
+
+Most of the code I've written belongs to the companies I wrote it for, so you won't find it here. What I can share is what came of it:
+
+- **Ad prediction and bidding:** started out designing click and conversion models (CTR, CVR) and automatic bidding at Mercado Ads, and now lead the teams working on those, plus user embeddings, audience building and budget distribution
+- **Generative AI:** led the ML work behind [GenAds](https://aws.amazon.com/solutions/case-studies/mercado-libre-mutt-data/), AI-generated ad banners for small sellers, built with other teams and external partners (7 countries, 90,000+ banners, 25% higher CTR than campaigns without it)
+- **Ads outside Mercado Libre:** led ML work on bidding and budgets, supporting the launch of [Display Extended Network](https://senalnews.com/es/digital/mercado-ads-expande-su-inventario-de-la-mano-de-display-extended-network) (~30,000 sites and apps)
+- **Leadership:** from individual contributor to leading several ML teams in under four years, plus running a learning series for them on problem solving, prioritization and communication
+- **Forecasting and fraud detection:** nationwide demand forecasting at Coca-Cola Embonor (12% better than the operational forecast) and a fraud detection engine at EY (caught 80% of possible cases)
+
+And some work that is out in the open:
+
+- **Papers:** co-author of two on applied ML, about [forecasting respiratory emergency admissions in Chile](https://doi.org/10.1016/j.scitotenv.2019.134978) and [monitoring processes with unsupervised learning](https://doi.org/10.1016/j.ifacol.2024.08.443)
+- **Teaching:** [a course on time series forecasting in R](https://github.com/bastianabaleiv/ts-forecasting-course) (30+ students, materials in Spanish), and three years of data mining and machine learning at university, for undergraduates and postgraduate diploma students
+- **Talks (in Spanish):** [forecasting time series in R](https://www.youtube.com/watch?v=RnHJRHez6fo) and [doing it with machine learning](https://www.youtube.com/watch?v=I0PFmYmfrhQ), among others
+
+Now that AI makes it easier to ship an idea, I'm starting to build small projects just for fun, and I'll share them here.
+
+Away from the keyboard: art, literature, my dog, and learning to play the piano (a different kind of keyboard).
+
+Say hi on [LinkedIn](https://www.linkedin.com/in/bastianaballay).
